@@ -1,6 +1,6 @@
 {
   "name": "eml-parser",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "Parse .eml and .msg files or convert to pdf, html, jpeg or png format. Extract headers and attachments from .eml and msg files.",
   "main": "index.js",
   "types": "index.d.ts",
